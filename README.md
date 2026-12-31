@@ -2,7 +2,9 @@
 
 🔭 I’m currently working on making myself a better (if possible at all) IT and Cyber guy...
 
-🌱 I used to develop in Java and ABAP but I do not any more as I turned my professional career towards systems administration, management and cyber securitization... I am however very keen on learning AI, ML, LLM!
+🌱 I used to develop in Java and ABAP but I do not any more as I turned my professional career towards systems administration, management and cyber securitization... I am however very keen on learning AI, ML, LLM!  
+My latest achievement was to finish the 5th edition of the CTOs program by [Startup Institute](https://startupsinstitute.com/programas/bootcamp-de-cto-chief-technology-officer/).  
+<img alt="CTOs program 5ed. by Certifier" src="https://cdn.certifier.io/13049a1b-4df8-4f7f-a1a4-a7e37a9a5180/credentials/01macfp4yv8d8eah89s6pay290/designs/01macew0zzc52swjarter3gw9g/1PoalAaHbe.png" width=640>
 
 👯 I’m looking to collaborate on any new challenges where I can leverage my cybersecurity expertise and technology background to lead teams, drive transformation and create meaningful business impact.
 
